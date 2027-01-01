@@ -1,6 +1,6 @@
 services:
   app:
-    image: ghcr.io/bantu-grow/bantu-grow:latest
+    image: ghcr.io/bantugrow/bantugrow:latest
     container_name: bantugrowcom-app
     expose:
       - "3000"
