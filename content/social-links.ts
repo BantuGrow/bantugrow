@@ -17,7 +17,7 @@ export const socialLinks: SocialLink[] = [
   },
   {
     platform: 'github',
-    url: 'https://github.com/Bantu-Grow',
+    url: 'https://github.com/BantuGrow',
     label: 'GitHub',
   },
 ]
